@@ -104,13 +104,13 @@ export const DEPENDENCIES: Dependency[] = [
     name: "Baseten",
     group: "AI & data",
     purpose:
-      "Hosted LLM (DeepSeek V4 Flash) for Pro polish, the agent router, answers and cloud suggestion checks (/api/ai, /api/agent/answer, /api/agent/suggest).",
+      "Hosted LLM (DeepSeek V4.1 Flash 1017) for Pro polish, the agent router, answers and cloud suggestion checks (/api/ai, /api/agent/answer, /api/agent/suggest).",
     plan: "Basic, pay as you go",
     planConfirmed: true,
     unitPrices: {
-      inputPer1M: { amount: 0.13, confirmed: true, source: "https://www.baseten.co/pricing/", asOf: ASOF, note: "DeepSeek-V4-Flash-0731" },
-      cachedInputPer1M: { amount: 0.028, confirmed: true, source: "https://www.baseten.co/pricing/", asOf: ASOF, note: "Not tracked separately; all input billed at the uncached rate here (a slight overestimate)." },
-      outputPer1M: { amount: 0.26, confirmed: true, source: "https://www.baseten.co/pricing/", asOf: ASOF },
+      inputPer1M: { amount: 0.30, confirmed: true, source: "https://www.baseten.co/pricing/", asOf: ASOF, note: "DeepSeek-V4.1-Flash-1017" },
+      cachedInputPer1M: { amount: 0.007, confirmed: true, source: "https://www.baseten.co/pricing/", asOf: ASOF, note: "Not tracked separately; all input billed at the uncached rate here (a slight overestimate)." },
+      outputPer1M: { amount: 1.20, confirmed: true, source: "https://www.baseten.co/pricing/", asOf: ASOF },
     },
     notes: [
       "Cost is computed from our own token counts (usage_daily). Baseten has no public usage API; reconcile with the Baseten billing page.",

@@ -39,7 +39,7 @@ bun run test:scenarios --as-os windows # Windows app ids on this build (an early
    touches Neon, Vercel or the user's account.
 
    Model calls go **directly to Baseten** with the same model as
-   `web/lib/ai.ts` (`deepseek-ai/DeepSeek-V4-Flash-0731`; override with
+   `web/lib/ai.ts` (`deepseek-ai/DeepSeek-V4.1-Flash-1017`; override with
    `TESTING_MODEL` if production's `AI_MODEL` differs), at temperature 0 with
    thinking off. Calling Baseten directly rather than the deployed `/api/ai`
    means no test token or account, no Free-pool or fair-use accounting, no

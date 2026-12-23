@@ -21,7 +21,7 @@ export type Message = {
 
 const BASETEN_URL = "https://inference.baseten.co/v1/chat/completions";
 /** The model web/lib/ai.ts uses unless AI_MODEL overrides it there. */
-export const DEFAULT_MODEL = "deepseek-ai/DeepSeek-V4-Flash-0731";
+export const DEFAULT_MODEL = "deepseek-ai/DeepSeek-V4.1-Flash-1017";
 
 export class Refused extends Error {
   constructor(readonly why: "dry" | "budget" | "no_key") {

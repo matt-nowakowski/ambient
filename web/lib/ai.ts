@@ -18,7 +18,7 @@ import { tokensFrom, type UsageKind, type UsagePlan } from "./usage";
 export const POLISH_MODEL_ID = "polish";
 
 const BASETEN_URL = "https://inference.baseten.co/v1/chat/completions";
-const UPSTREAM_MODEL = process.env.AI_MODEL ?? "deepseek-ai/DeepSeek-V4-Flash-0731";
+const UPSTREAM_MODEL = process.env.AI_MODEL ?? "deepseek-ai/DeepSeek-V4.1-Flash-1017";
 
 export const LIMITS = {
   maxMessages: 8,
